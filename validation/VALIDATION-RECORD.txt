@@ -1,0 +1,32 @@
+DTE-P11 Rev. 0.2 | Development validation record
+16 December 2026
+
+PASS: The original Rev. 0.1 model, browser storage adapter and fictional
+training catalog are byte-for-byte unchanged. The storage namespace
+remains compatible at the same browser origin and path.
+
+PASS: Nine Node model tests for the independent CBTA workflow, failed
+attempts, revision, organization scope and local persistence.
+
+PASS: Emulated UI smoke test using the actual renderer and event routing
+from account request through qualification review, organization switch,
+escaped responses and record reset.
+
+PASS: Static HTTP project-subpath test. All five relative assets resolve,
+two local Inter font assets resolve, the .nojekyll file is present, and no external API dependency is declared.
+
+PASS: MyBrand token, layout, print, status-label and source hygiene checks.
+Selected text contrast pairs meet at least 4.5:1. No reference imagery,
+manufacturer branding, credentials or live records are distributed.
+
+PENDING: Actual browser visual review, native form handling, desktop and
+mobile layout, keyboard and assistive technology testing, and print
+preview. The test environment contained a browser launcher but no
+working installed browser executable. Static/emulated tests are not
+browser or accessibility certification.
+
+PENDING: User acceptance of Rev. 0.2 and any real GitHub Pages deployment.
+Rev. 0.1 was reported to work by the user; this does not establish
+acceptance of the new revision. No public site is created by this release.
+P11 remains a fictional demonstration with no authentication or shared
+training record service. No operational use or qualification is authorized.

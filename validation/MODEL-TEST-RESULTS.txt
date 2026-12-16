@@ -1,0 +1,17 @@
+✔ catalog provides two independent organizations with coherent program mapping (1.58876ms)
+✔ new fictional request, scoped master approval, decline and immutable input state (1.863173ms)
+✔ plan requires assigned mentor, valid date and qualified assessor; candidate acknowledgement locks plan (1.273035ms)
+✔ different organization policy allows a qualified combined mentor / assessor (0.273131ms)
+✔ practice requires activation; partial draft allowed but incomplete submission rejected (1.128128ms)
+✔ full simulated lifecycle through qualification with no automatic qualification (1.995542ms)
+✔ not-yet-met assessment requires practice and retains prior attempts (4.135712ms)
+✔ formative revision returns all practice units to draft (0.381975ms)
+✔ local persistence, reset and unusable storage fallback (1.698726ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 180.009729

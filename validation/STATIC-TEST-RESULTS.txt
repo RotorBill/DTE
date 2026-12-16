@@ -1,0 +1,1 @@
+PASS static project-subpath entry, all five relative script/style assets, two local font assets, .nojekyll and no network API dependency.

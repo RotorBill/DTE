@@ -1,0 +1,106 @@
+DTE-P11 Rev. 0.2 — MyBrand independent web prototype
+Acceptance tests | 16 December 2026
+Reviewer: ____________________ Date: ____________________
+Browser/device: ____________________ URL: ____________________
+Use fictional records only. Mark PASS/FAIL or PENDING with explanation.
+
+01 [ ] Local start
+Extract package, open index.html or a local static server. Verify start
+without folder picker, sign-in password, server or internet dependency.
+Confirm persistent/local or temporary browser storage status. Review
+notice that this is fictional and not approved for operational training.
+
+02 [ ] Organization and workspace configuration
+Switch between Northfield and Ridgeline. Verify distinctive program
+titles, objectives, scenarios, staff identities and assessor policy.
+Switch organization again. No other organization's candidates should
+appear through normal UI. This is demonstration scope, not security.
+
+03 [ ] Account request & approval
+Select Northfield and Prospective candidate workspace. Request a
+fictional account. In Master user > Account requests, select assigned
+program and mentor, approve. Verify request status and candidate ID.
+Check Registry & enrollment. Approve once only. Decline another request.
+No personal information or passwords are required.
+
+04 [ ] Development plan and assessor assignment
+Switch to Instructor / Mentor. Open new candidate; create goal, prior
+experience, development needs, assessor and target date using fictitious
+data. Save. Northfield requires separate assessor; Ridgeline allows
+a qualified combined role. Check candidate status awaiting acknowledgement.
+
+05 [ ] Candidate acknowledgement
+Switch to Candidate and select newly registered identity. Review plan.
+Before acknowledgement attempt Learning & practice (must remain locked).
+Acknowledge plan and verify active training. Mentor sees locked plan.
+
+06 [ ] Integrated instruction and practice
+Open Learning & practice. Complete U1–U3 using original fictional
+lesson, instructional presentation and guided practice on each unit.
+Save a partial draft, leave and reopen. Submit all required responses.
+Verify candidate progress and no instructor guidance in candidate UI.
+Mentor Delivery view must show contextual instructor guidance.
+
+07 [ ] Formative readiness
+Before all units submitted, confirm readiness review is unavailable.
+After all submitted, review work as assigned mentor. Choose Further
+guided practice required; verify practice returns to draft. Resubmit.
+Record Ready for independent task; verify practice locks.
+
+08 [ ] Independent task & assessment
+Candidate opens Independent task; submit original fictional plan.
+Assessor selects appropriate assigned identity and candidate. Review
+work, rate every criterion and provide evidence/feedback. Choose one
+Not yet met; verify further development, no qualification approval.
+Repeat practice, readiness and independent task. Record all Met.
+Check previous attempt history and candidate feedback.
+
+09 [ ] Qualification review & audit
+Master user > Qualification review. Review successful criterion ratings,
+record fictional decision and remarks. Confirm no automatic qualification
+from training or assessment alone and no actual authorization conferred.
+Review Activity history; verify actions recorded in organization scope.
+
+10 [ ] Persistence and reset
+Reload same URL and browser profile. Verify records remain when storage
+is supported; workspace begins in Master mode. Open a separate browser/
+private profile: independent demo seed data expected. Reset requires
+confirmation and restores fictional records for both organizations.
+
+11 [ ] Source separation & public content review
+Developer > Content package: inspect organization metadata and export
+fictional program JSON. Verify code/content directories are separate.
+Review package before personal hosting: no restricted information,
+actual company branding, live records, credentials or proprietary content.
+
+12 [ ] Web hosting & browser validation
+Follow DEPLOYMENT.md using an approved separate repository containing
+only this independent demonstration. Verify GitHub Pages HTTPS URL,
+script/style loading under project subpath, UI and form responsiveness,
+desktop/mobile readability, storage behavior and the complete workflow.
+Do not enter personal data. Verify another user's browser has independent
+demo data. Actual server authentication and shared records are NOT in P11.
+
+13 [ ] MyBrand visual identity
+Verify the charcoal-first canvas, layered panels, restrained crimson
+actions, cedar progress, olive status badges, readable off-white text
+and monospace identifiers in all six workspaces. Verify no organization
+logos, company names, or original reference images are included. Verify
+correct warning state for Not yet met; use color plus status text.
+
+14 [ ] Responsive curriculum and evaluation panels
+On a wide desktop, open Candidate > Learning & practice. Verify the
+260 px left curriculum rail, center lesson and 340 px context panel.
+As Assessor, open an unassessed task and verify criterion-entry panel at
+right. At tablet and mobile widths, confirm the navigation moves above
+the workspace and right panels stack below content. Verify touch targets,
+keyboard focus, and that tables can scroll without clipping the page.
+
+15 [ ] Local status and print
+Verify LOCAL STORAGE READY or TEMPORARY SESSION plus NO SYNC remains
+visible during workspace use. Verify that print preview uses white
+paper, dark text and light gray table headers. Test forms, long text,
+and candidate records; verify no inaccessible data or clipped content.
+
+Overall result: _____________________
+Notes/corrective actions: ___________________________________________
